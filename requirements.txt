@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+
+give me a readme file for this project
+and add in this on proper place
+
+the user should make a hotspot from a pc for example and connect the other device he wents to share files with 
+
+in windows 11 pc in the hotspot setting after connection he will find the ip of the other connected device and for example if it is 192.168.137.20 the pc ip should be 192.168.137.1 and this will be added to the link he will open in browser to open the website on 192.168.137.1:9050 
+
+i changed the port
